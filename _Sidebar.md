@@ -7,8 +7,8 @@
 - [Moments and features](04-Moments-and-features)
 - [Classification](05-Classification)
 - [Evaluation](06-Evaluation)
-- [Embeddings ResNet18](07-Embeddings-ResNet18)
-- [Cpp concepts](08-Cpp-concepts)
+- [Embeddings (ResNet18)](07-Embeddings-ResNet18)
+- [C++ notes](08-Cpp-concepts)
 - [System and web](09-System-and-web)
 - [Failure analysis](10-Failure-analysis)
 
