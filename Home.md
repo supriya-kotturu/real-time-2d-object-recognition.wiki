@@ -20,9 +20,6 @@ one topic in three parts:
 | 8 | [C++ concepts](08-Cpp-concepts) | cv::Mat sharing, out-parameters, const references, CV_32S |
 | 9 | [System and web](09-System-and-web) | Session, flow control, WebAssembly, the worker, WebGPU |
 | 10 | [Failure analysis](10-Failure-analysis) | why the phone was "ball", why blobs get confused |
-| 11 | [Likely questions](11-Likely-questions) | a 20-question drill, mixed topics |
-
-**Suggested order with little time:** 11 first (drill), then whatever you missed.
 
 **Be ready to say who wrote what.** Task 1 you wrote by hand. Task 2's grassfire was written by
 the AI from your pseudocode, and you hand-checked small grids. The rest was written by the AI
