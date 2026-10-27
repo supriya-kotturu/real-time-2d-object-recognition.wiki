@@ -12,4 +12,4 @@
 - [System and web](09-System-and-web)
 - [Failure analysis](10-Failure-analysis)
 
-[Live demo](https://real-time-object-recognition.netlify.app) · [Repository](https://github.com/supriya-kotturu/real-time-2d-object-recognition) · [Architecture](https://github.com/supriya-kotturu/real-time-2d-object-recognition/blob/main/ARCHITECTURE.md)
+[Live demo](https://real-time-2d-object-recognition.netlify.app) · [Repository](https://github.com/supriya-kotturu/real-time-2d-object-recognition) · [Architecture](https://github.com/supriya-kotturu/real-time-2d-object-recognition/blob/main/ARCHITECTURE.md)
